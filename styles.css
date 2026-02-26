@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F1E3;
+    width: 1920px;
+    min-height: 3068px;
+    position: relative;
+    overflow-x: auto;
+}
+
+nav {
+    left: 0;
+    top: 0;
+    position: absolute;
+    width: 1920px;
+    height: 128px;
+    background: #F5F1E3;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 163px;
+    gap: 100px;
+    z-index: 100;
+}
+
+.nav-link {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 150%;
+    text-decoration: none;
+    color: #1B9AAA;
+}
+
+.hero-section {
+    position: absolute;
+    width: 1920px;
+    height: 952px;
+    left: 0;
+    top: 128px;
+    background: #1B9AAA;
+    background-image: url("group-kittens-are-standing-together-one-has-blue-background-large.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 0;
+}
+
+h1 {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 160px;
+    line-height: 150%;
+    color: #F5F1E3;
+    margin-top: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.hero-content p {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 150%;
+    color: #F5F1E3;
+    width: 1274px;
+    text-align: center;
+}
+
+.cat-section {
+    position: absolute;
+    width: 1920px;
+    top: 1080px;
+    padding: 76px 163px 0 163px;
+}
+
+.cat-section h2 {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 150%;
+    color: #1B9AAA;
+    margin-bottom: 40px;
+    width: 792px;
+    height: 72px;
+}
+
+.content-container {
+    display: flex;
+    gap: 100px;
+}
+
+.text-content {
+    width: 625px;
+}
+
+.text-about {
+    font-family: "Raleway";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: justify;
+    color: #7D6D61;
+    margin-bottom: 30px;
+}
+
+.text-highlight {
+    font-family: "Ubuntu";
+    font-style: bold;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: justify;
+    color: #1B9AAA;
+    margin-bottom: 0;
+}
+
+.image-content {
+    width: 920px;
+    height: 812px;
+    background-color: #F5F1E3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    background-image: url("woman-petting-rescue-cat.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.search-section {
+    position: absolute;
+    width: 1920px;
+    top: 2160px;
+    padding-left: 163px;
+}
+
+.search-container {
+    width: 1596px;
+    height: 354px;
+    background: #F5F1E3;
+    border: 4px solid #1B9AAA;
+    border-radius: 32px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.search-title {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 150%;
+    color: #1B9AAA;
+    text-align: left;
+    position: absolute;
+    width: 950x;
+    height: 72px;
+    margin-bottom: 73px;
+    left: 101px;
+    top: 73px;
+    margin: 0;
+}
+
+.search-box {
+    position: absolute;
+    width: 950px;
+    height: 64px;
+    left: 100px;
+    top: 177px;
+    background: #1B9AAA;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.search-box p {
+    font-family: "Raleway";
+    font-style: italic;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    color: #F5F1E3;
+    width: 950px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+}
+
+.search-image {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 475px;
+    height: 100%;
+    background-image: url("Cat-and-dog-rafiki.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #F5F1E3;
+}
+
+.search-description {
+    width: 1595px;
+    margin-top: 60px;
+}
+
+.search-description p {
+    font-family: "Raleway";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: justify;
+    color: #7D6D61;
+}
+
+footer {
+    position: absolute;
+    width: 1920px;
+    height: 128px;
+    left: 0;
+    top: 2940px;
+    background: #1B9AAA;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 163px;
+}
+
+.footer-left, .footer-right {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 150%;
+    color: #F5F1E3;
+    height: 54px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-left {
+    width: 320px;
+}
+
+.footer-right {
+    width: 320px;
+    justify-content: flex-end;
+}

@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F1E3;
+    width: 1920px;
+    min-height: 2072px;
+    position: relative;
+    overflow-x: auto;
+}
+
+nav {
+    left: 0;
+    top: 0;
+    position: absolute;
+    width: 1920px;
+    height: 128px;
+    background: #F5F1E3;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 163px;
+    gap: 100px;
+    z-index: 100;
+} 
+
+.nav-link {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 150%;
+    text-decoration: none;
+    color: #1B9AAA;
+}
+
+.cat-profile-section {
+    position: absolute;
+    width: 1920px;
+    top: 128px;
+    padding: 68px 163px;
+    background: #1B9AAA;
+    min-height: 952px;
+}
+
+.cat-profile-container {
+    display: flex;
+    gap: 104px;
+    align-items: flex-start;
+}
+
+.main-cat-image {
+    width: 789px;
+    height: 778px;
+    background-image: url("cat1.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 32px;
+}
+
+.cat-info-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 0;
+}
+
+h1 {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 160px;
+    line-height: 1;
+    color: #F5F1E3;
+    margin: 0;
+}
+
+.cat-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: -20px;
+}
+
+.cat-details p {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 150%;
+    color: #F5F1E3;
+    margin: 0;
+}
+
+.cat-description {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cat-description p {
+    font-family: "Raleway";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: justify;
+    color: #1B1B3A;
+    margin: 0;
+}
+
+.cat-photos-section {
+    position: absolute;
+    height: auto;
+    width: 1920px;
+    top: 1080px;
+    padding: 76px 163px;
+    background: #F5F1E3;
+}
+
+.photos-title {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 128px;
+    line-height: 1;
+    color: #1B9AAA;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.cat-photo {
+    width: 465px;
+    height: 465px;
+    border-radius: 32px;
+    background-size: cover;
+    background-position: center;
+}
+
+.photo-1 {
+    background-image: url("misty1.jpg");
+}
+
+.photo-2 {
+    background-image: url("misty2.jpg");
+}
+
+.photo-3 {
+    background-image: url("misty3.jpg");
+}
+
+.gallery-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1595px; 
+    margin: 0 auto 60px;
+}
+
+.photos-grid {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.nav-arrow {
+    width: 50px;
+    height: 50px;
+}
+
+.left-arrow {
+    background-image: url("стрелка1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 20px;
+}
+
+.right-arrow {
+    background-image: url("стрелка2.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 20px;
+}
+
+footer {
+    position: absolute;
+    width: 1920px;
+    height: 128px;
+    left: 0;
+    top: 1944px;
+    background: #1B9AAA;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 163px;
+}
+
+.footer-left, .footer-right {
+    font-family: "Yanone Kaffeesatz";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 150%;
+    color: #F5F1E3;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    width: 320px;
+}
+
+.footer-right {
+    justify-content: flex-end;
+}
